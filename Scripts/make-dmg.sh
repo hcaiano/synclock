@@ -5,7 +5,7 @@
 # Env:   VERSION   (default 0.1.0)
 #
 # Run Scripts/build-app.sh first. For a release, sign + notarize the .app
-# BEFORE this, then notarize + staple the resulting DMG (see RELEASING.md).
+# BEFORE this, then notarize + staple the resulting DMG.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"

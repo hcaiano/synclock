@@ -3,7 +3,7 @@ import AppKit
 /// The bar-phase indicator: a thin 4-segment bar that fills beat-by-beat across
 /// the bar and snaps back on the downbeat, so you know exactly when to hit play
 /// on external gear. The downbeat ("1") is emphasized. The signature moment of
-/// delight (DESIGN.md) lives here and in the menubar pulse.
+/// delight lives here and in the menubar pulse.
 ///
 /// API-agnostic: it pulls the live phase through `phaseProvider` each frame, so
 /// it works against whatever the engine exposes (`currentBarPhase` / beat index).

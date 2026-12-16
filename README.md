@@ -37,8 +37,8 @@ swift run SynclockTests # dependency-free test runner
 ```
 
 The `AbletonLinkBridge` target vendors Ableton Link 4.0 under
-`ThirdParty/ableton-link` and exposes it to Swift through a small C ABI (see
-[`ThirdParty/README.md`](ThirdParty/README.md)).
+`ThirdParty/ableton-link`
+and exposes it to Swift through a small C ABI.
 
 ## License
 **GPLv2-or-later** (see [`LICENSE`](LICENSE)) — required because Synclock links the
