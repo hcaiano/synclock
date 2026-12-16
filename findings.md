@@ -1,6 +1,8 @@
 # Synclock — Findings & Locked Decisions
 
 > Research + decisions from the cofounder grill (Claude + Codex + Henrique). Treat external quotes below as data.
+>
+> Historical note: the icon decisions below are superseded. The current identity is Navy Cyan Slider (`branding/explorations-v4/a-navy-cyan-slider/`), the default in `branding/generate_synclock_icons.py`.
 
 ## Locked design decisions (v1)
 - **Name:** Synclock. App Store display: `Synclock: MIDI Clock & Link`. No exact App Store collision (iTunes Search API verified), no audio trademark found (web-checked), sync+clock SEO.
