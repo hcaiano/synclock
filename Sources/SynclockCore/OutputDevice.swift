@@ -1,7 +1,7 @@
 import Foundation
 
-/// Live status of a MIDI output (GOAL_PROMPT.md state model). Status is never
-/// color-only in the UI — paired with a label/shape (DESIGN.md).
+/// Live status of a MIDI output. Status is never
+/// color-only in the UI — paired with a label/shape.
 public enum OutputStatus: String, Codable, Equatable {
     /// Present, enabled, currently emitting clock/transport (incl. continuous
     /// F8 while stopped if clock-while-stopped is ON).

@@ -1,8 +1,8 @@
 import AppKit
 
 /// The signature pulse — a small accent dot that flashes on the beat while the
-/// clock runs. Respects Reduce Motion (becomes a steady lit dot). DESIGN.md:
-/// the one delight; everything else defers to macOS idiom.
+/// clock runs. Respects Reduce Motion (becomes a steady lit dot).
+/// The one delight; everything else defers to macOS idiom.
 final class PulseView: NSView {
     private let dot = CALayer()
     private var beating = false

@@ -1,6 +1,6 @@
 import AppKit
 
-/// Synclock palette + metrics, from DESIGN.md. Restrained: neutral surfaces,
+/// Synclock palette + metrics. Restrained: neutral surfaces,
 /// one Slider Cyan accent reserved for active/selected/primary + the pulse,
 /// derived from the app icon (deep navy + glowing cyan slider mark).
 enum Theme {
